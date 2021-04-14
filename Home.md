@@ -36,3 +36,43 @@ Radix and Diminished Radix Complement
 
 ## SWOT Analysis
 
+![](https://github.com/yuktiPatel/MiniProject_261530/blob/main/1_Requirements/swot%20analysis.png)
+
+
+# 4W's and 1'H
+
+## Who:
+* Microprocessors, microcontrollers, digital logic systems.
+
+## What:
+* To represent any negative number we can use minus(-) sign but the computer does not use this sign instead it will store its complement. Also for doing subtraction, we need additional hardware for borrow but we can do the addition of the 1st number and 2nd number compliment which will be faster and will also not need the additional hardware.
+
+## When:
+* This problem begin when we start to integrate arithmetic operations and logical operations in processors, controller or any hardware.
+
+## Where:
+* This project is expected to be used in hardware where arithmetic or logical operations are needed to be performed. 
+
+## How:
+* For subtraction, we require additional circuitry so this subtraction can be done without any additional hardware by using addition. So for this complement of 2nd number will be taken
+
+
+# Detail Requirements
+
+## High Level Requirements
+
+| ID |Description | Category | Status |
+| --------------- | --------------- | --------------- | ----------------- |
+| HR01 | User shall be able to choose the number system and complement| Technical | Implemented |
+| HR02 | User shall be able to exit or to continue with the system | Technical |  In progress |
+
+## Low Level Requirements
+
+| ID |Description | HLR ID | Status |
+| --------------- | --------------- | --------------- | ----------------- |
+| LR01 | User shall be able to choose the number system : Binary, Octal, Decimal, Hexadecimal| HR01 | Implemented |
+| LR02 | User shall be able to select 1 or 2 Complement for Binary Number System | HR01 |  Implemented |
+| LR03 | User shall be able to select 7 or 8 Complement for Octal Number System | HR01 |  Implemented |
+| LR04 | User shall be able to select 9 or 10 Complement for Decimal Number System | HR01 |  Implemented |
+| LR05 | User shall be able to select 15 or 16 Complement for Hexadecimal Number System | HR01 |  Implemented |
+| LR06 | User shall be able to select whether he want to continue or exit the system | HR02 |  In progress |
