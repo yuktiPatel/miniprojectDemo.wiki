@@ -19,7 +19,20 @@ Main aim of finding Radix and Diminished Radix complement is obtain the negative
 
 ### Benifits
 
-1. Radix and Diminished Radix Complement 
+Radix and Diminished Radix Complement 
 * The use of complements is to mainly perform Subtraction. We can easily perform addition, in contrast if we would like to implement subtraction using logic gates we require more digital hardware for borrowing and it is also less efficient.
 * The negative zeros are also eliminated by r's complement.  
+
+## Defining our system
+### Explaination
+* Radix and Diminished Radix Complex have few inbuilt features 
+> 1's and 2's Complement
+
+> 7's and 8's Complement
+
+> 9's and 10's Complement
+
+> 15's and 16's Complement
+
+## SWOT Analysis
 
