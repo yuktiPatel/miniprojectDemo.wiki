@@ -1,3 +1,16 @@
+#SDLC Activity Based Learning
+
+## RADIX AND DIMINISHED RADIX COMPLEMENT IMPLEMENTED USING SDLC
+
+## Folder Structure
+| Folder|Description | 
+| --------------- | --------------- | 
+| | |
+| | |
+| | | 
+
+
+
 # Requirements
 
 ## Introduction
