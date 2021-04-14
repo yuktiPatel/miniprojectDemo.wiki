@@ -76,3 +76,14 @@ Radix and Diminished Radix Complement
 | LR04 | User shall be able to select 9 or 10 Complement for Decimal Number System | HR01 |  Implemented |
 | LR05 | User shall be able to select 15 or 16 Complement for Hexadecimal Number System | HR01 |  Implemented |
 | LR06 | User shall be able to select whether he want to continue or exit the system | HR02 |  In progress |
+
+
+
+# 1. Sequence Diagram
+
+![](https://github.com/yuktiPatel/MiniProject_261530/blob/main/2_Architecture/Sequence%20Diagram/sequenceDiagram.jpg)
+
+
+# 2. Use Case Diagram
+
+![](https://github.com/yuktiPatel/MiniProject_261530/blob/main/2_Architecture/Use%20Case%20diagram/UseCaseDiagram.jpg)
