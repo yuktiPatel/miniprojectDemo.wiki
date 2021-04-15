@@ -1,6 +1,7 @@
 # SDLC Activity Based Learning
 
-## RADIX AND DIMINISHED RADIX COMPLEMENT IMPLEMENTED USING SDLC
+![](https://github.com/yuktiPatel/MiniProject_261530/blob/main/Banner.png)
+
 
 ## Folder Structure
 | Folder|Description | 
